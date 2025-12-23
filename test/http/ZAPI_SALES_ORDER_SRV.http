@@ -1,0 +1,2069 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### A_SalesOrder
+# @name A_SalesOrder_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrder
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrder
+# @name A_SalesOrder_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrder
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "r-20536674",
+  "SalesOrderType": "6674",
+  "SalesOrganization": "6674",
+  "DistributionChannel": "74",
+  "OrganizationDivision": "74",
+  "SalesGroup": "674",
+  "SalesOffice": "6674",
+  "SalesDistrict": "536674",
+  "SoldToParty": "y-20536674",
+  "CreationDate": "2021-10-13",
+  "CreatedByUser": "ser-20536674",
+  "LastChangeDate": "2004-01-25",
+  "SenderBusinessSystemName": "SenderBusinessSystemName-20536674",
+  "ExternalDocumentID": "ExternalDocumentID-20536674",
+  "LastChangeDateTime": "2019-10-19T00:00:00.000Z",
+  "ExternalDocLastChangeDateTime": "2002-04-19T00:00:00.000Z",
+  "PurchaseOrderByCustomer": "PurchaseOrderByCustomer-20536674",
+  "PurchaseOrderByShipToParty": "PurchaseOrderByShipToParty-20536674",
+  "CustomerPurchaseOrderType": "6674",
+  "CustomerPurchaseOrderDate": "2017-08-26",
+  "SalesOrderDate": "2010-02-25",
+  "TotalNetAmount": 25568114.257,
+  "OverallDeliveryStatus": "4",
+  "TotalBlockStatus": "4",
+  "OverallOrdReltdBillgStatus": "4",
+  "OverallSDDocReferenceStatus": "4",
+  "TransactionCurrency": "36674",
+  "SDDocumentReason": "674",
+  "PricingDate": "2007-06-07",
+  "PriceDetnExchangeRate": 3963.23427,
+  "BillingPlan": "n-20536674",
+  "RequestedDeliveryDate": "2018-05-24",
+  "ShippingCondition": "74",
+  "CompleteDeliveryIsDefined": true,
+  "ShippingType": "74",
+  "HeaderBillingBlockReason": "74",
+  "DeliveryBlockReason": "74",
+  "DeliveryDateTypeRule": "4",
+  "IncotermsClassification": "674",
+  "IncotermsTransferLocation": "rmsTransferLocation-20536674",
+  "IncotermsLocation1": "IncotermsLocation1-20536674",
+  "IncotermsLocation2": "IncotermsLocation2-20536674",
+  "IncotermsVersion": "6674",
+  "CustomerPriceGroup": "74",
+  "PriceListType": "74",
+  "CustomerPaymentTerms": "6674",
+  "PaymentMethod": "4",
+  "FixedValueDate": "2001-12-12",
+  "AssignmentReference": "Reference-20536674",
+  "ReferenceSDDocument": "t-20536674",
+  "ReferenceSDDocumentCategory": "6674",
+  "AccountingDocExternalReference": "ference-20536674",
+  "CustomerAccountAssignmentGroup": "74",
+  "AccountingExchangeRate": 9837.17062,
+  "CustomerGroup": "74",
+  "AdditionalCustomerGroup1": "674",
+  "AdditionalCustomerGroup2": "674",
+  "AdditionalCustomerGroup3": "674",
+  "AdditionalCustomerGroup4": "674",
+  "AdditionalCustomerGroup5": "674",
+  "SlsDocIsRlvtForProofOfDeliv": true,
+  "CustomerTaxClassification1": "4",
+  "CustomerTaxClassification2": "4",
+  "CustomerTaxClassification3": "4",
+  "CustomerTaxClassification4": "4",
+  "CustomerTaxClassification5": "4",
+  "CustomerTaxClassification6": "4",
+  "CustomerTaxClassification7": "4",
+  "CustomerTaxClassification8": "4",
+  "CustomerTaxClassification9": "4",
+  "TaxDepartureCountry": "674",
+  "VATRegistrationCountry": "674",
+  "SalesOrderApprovalReason": "6674",
+  "SalesDocApprovalStatus": "4",
+  "OverallSDProcessStatus": "4",
+  "TotalCreditCheckStatus": "4",
+  "OverallTotalDeliveryStatus": "4",
+  "OverallSDDocumentRejectionSts": "4",
+  "BillingDocumentDate": "2022-08-13",
+  "ContractAccount": "unt-20536674",
+  "AdditionalValueDays": "74",
+  "CustomerPurchaseOrderSuplmnt": "6674",
+  "ServicesRenderedDate": "2013-04-30",
+  "to_BillingPlan": {
+    "SalesOrder": "lan-915194",
+    "BillingPlan": "lan-915194"
+  }
+}
+
+
+### A_SalesOrder
+# @name A_SalesOrder_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrder/r-20536674
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "r-20536674",
+  "SalesOrderType": "6674",
+  "SalesOrganization": "6674",
+  "DistributionChannel": "74",
+  "OrganizationDivision": "74",
+  "SalesGroup": "674",
+  "SalesOffice": "6674",
+  "SalesDistrict": "536674",
+  "SoldToParty": "y-20536674",
+  "CreationDate": "2021-10-13",
+  "CreatedByUser": "ser-20536674",
+  "LastChangeDate": "2004-01-25",
+  "SenderBusinessSystemName": "SenderBusinessSystemName-20536674",
+  "ExternalDocumentID": "ExternalDocumentID-20536674",
+  "LastChangeDateTime": "2019-10-19T00:00:00.000Z",
+  "ExternalDocLastChangeDateTime": "2002-04-19T00:00:00.000Z",
+  "PurchaseOrderByCustomer": "PurchaseOrderByCustomer-20536674",
+  "PurchaseOrderByShipToParty": "PurchaseOrderByShipToParty-20536674",
+  "CustomerPurchaseOrderType": "6674",
+  "CustomerPurchaseOrderDate": "2017-08-26",
+  "SalesOrderDate": "2010-02-25",
+  "TotalNetAmount": 25568114.257,
+  "OverallDeliveryStatus": "4",
+  "TotalBlockStatus": "4",
+  "OverallOrdReltdBillgStatus": "4",
+  "OverallSDDocReferenceStatus": "4",
+  "TransactionCurrency": "36674",
+  "SDDocumentReason": "674",
+  "PricingDate": "2007-06-07",
+  "PriceDetnExchangeRate": 3963.23427,
+  "BillingPlan": "n-20536674",
+  "RequestedDeliveryDate": "2018-05-24",
+  "ShippingCondition": "74",
+  "CompleteDeliveryIsDefined": true,
+  "ShippingType": "74",
+  "HeaderBillingBlockReason": "74",
+  "DeliveryBlockReason": "74",
+  "DeliveryDateTypeRule": "4",
+  "IncotermsClassification": "674",
+  "IncotermsTransferLocation": "rmsTransferLocation-20536674",
+  "IncotermsLocation1": "IncotermsLocation1-20536674",
+  "IncotermsLocation2": "IncotermsLocation2-20536674",
+  "IncotermsVersion": "6674",
+  "CustomerPriceGroup": "74",
+  "PriceListType": "74",
+  "CustomerPaymentTerms": "6674",
+  "PaymentMethod": "4",
+  "FixedValueDate": "2001-12-12",
+  "AssignmentReference": "Reference-20536674",
+  "ReferenceSDDocument": "t-20536674",
+  "ReferenceSDDocumentCategory": "6674",
+  "AccountingDocExternalReference": "ference-20536674",
+  "CustomerAccountAssignmentGroup": "74",
+  "AccountingExchangeRate": 9837.17062,
+  "CustomerGroup": "74",
+  "AdditionalCustomerGroup1": "674",
+  "AdditionalCustomerGroup2": "674",
+  "AdditionalCustomerGroup3": "674",
+  "AdditionalCustomerGroup4": "674",
+  "AdditionalCustomerGroup5": "674",
+  "SlsDocIsRlvtForProofOfDeliv": true,
+  "CustomerTaxClassification1": "4",
+  "CustomerTaxClassification2": "4",
+  "CustomerTaxClassification3": "4",
+  "CustomerTaxClassification4": "4",
+  "CustomerTaxClassification5": "4",
+  "CustomerTaxClassification6": "4",
+  "CustomerTaxClassification7": "4",
+  "CustomerTaxClassification8": "4",
+  "CustomerTaxClassification9": "4",
+  "TaxDepartureCountry": "674",
+  "VATRegistrationCountry": "674",
+  "SalesOrderApprovalReason": "6674",
+  "SalesDocApprovalStatus": "4",
+  "OverallSDProcessStatus": "4",
+  "TotalCreditCheckStatus": "4",
+  "OverallTotalDeliveryStatus": "4",
+  "OverallSDDocumentRejectionSts": "4",
+  "BillingDocumentDate": "2022-08-13",
+  "ContractAccount": "unt-20536674",
+  "AdditionalValueDays": "74",
+  "CustomerPurchaseOrderSuplmnt": "6674",
+  "ServicesRenderedDate": "2013-04-30",
+  "to_BillingPlan": {
+    "SalesOrder": "lan-915194",
+    "BillingPlan": "lan-915194"
+  }
+}
+
+
+### A_SalesOrder
+# @name A_SalesOrder_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrder/r-20536674
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderBillingPlan
+# @name A_SalesOrderBillingPlan_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderBillingPlan
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderBillingPlan
+# @name A_SalesOrderBillingPlan_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderBillingPlan
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "lan-915194",
+  "BillingPlan": "lan-915194",
+  "BillingPlanStartDate": "2016-08-27",
+  "BillingPlanStartDateRule": "94",
+  "ReferenceBillingPlan": "lan-915194",
+  "BillingPlanCategory": "4",
+  "BillingPlanType": "94",
+  "BillingPlanEndDate": "2001-11-11",
+  "BillingPlanEndDateRule": "94",
+  "BillingPlanSearchTerm": "erm-915194",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderBillingPlan
+# @name A_SalesOrderBillingPlan_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderBillingPlan(SalesOrder='lan-915194',BillingPlan='lan-915194')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "lan-915194",
+  "BillingPlan": "lan-915194",
+  "BillingPlanStartDate": "2016-08-27",
+  "BillingPlanStartDateRule": "94",
+  "ReferenceBillingPlan": "lan-915194",
+  "BillingPlanCategory": "4",
+  "BillingPlanType": "94",
+  "BillingPlanEndDate": "2001-11-11",
+  "BillingPlanEndDateRule": "94",
+  "BillingPlanSearchTerm": "erm-915194",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderBillingPlan
+# @name A_SalesOrderBillingPlan_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderBillingPlan(SalesOrder='lan-915194',BillingPlan='lan-915194')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderBillingPlanItem
+# @name A_SalesOrderBillingPlanItem_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderBillingPlanItem
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderBillingPlanItem
+# @name A_SalesOrderBillingPlanItem_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderBillingPlanItem
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "m-10360672",
+  "BillingPlan": "m-10360672",
+  "BillingPlanItem": "360672",
+  "BillingPlanDateCategory": "72",
+  "BillingPlanBillingDate": "2002-12-29",
+  "BillingPlanAmount": 24459343.294,
+  "TransactionCurrency": "60672",
+  "BillingPlanAmountPercent": 397.29,
+  "CustomerPaymentTerms": "0672",
+  "ProposedBillingDocumentType": "0672",
+  "BillingPlanDateDescriptionCode": "0672",
+  "BillingBlockReason": "72",
+  "BillingPlanServiceStartDate": "2009-04-09",
+  "BillingPlanServiceEndDate": "2013-01-23",
+  "BillingPlanRelatedBillgStatus": "2",
+  "BillingPlanType": "72",
+  "AdoptingBillingDateID": "2",
+  "BillingPlanBillingRule": "2",
+  "BillingPlanMilestoneUsage": "60672",
+  "BillgPlnDteCorrectionRfndType": "2",
+  "AccountingExchangeRate": 8965.16847,
+  "PostponementReason": "PostponementReason-10360672",
+  "to_BillingPlan": {
+    "SalesOrder": "lan-915194",
+    "BillingPlan": "lan-915194"
+  },
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderBillingPlanItem
+# @name A_SalesOrderBillingPlanItem_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderBillingPlanItem(SalesOrder='m-10360672',BillingPlan='m-10360672',BillingPlanItem='360672')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "m-10360672",
+  "BillingPlan": "m-10360672",
+  "BillingPlanItem": "360672",
+  "BillingPlanDateCategory": "72",
+  "BillingPlanBillingDate": "2002-12-29",
+  "BillingPlanAmount": 24459343.294,
+  "TransactionCurrency": "60672",
+  "BillingPlanAmountPercent": 397.29,
+  "CustomerPaymentTerms": "0672",
+  "ProposedBillingDocumentType": "0672",
+  "BillingPlanDateDescriptionCode": "0672",
+  "BillingBlockReason": "72",
+  "BillingPlanServiceStartDate": "2009-04-09",
+  "BillingPlanServiceEndDate": "2013-01-23",
+  "BillingPlanRelatedBillgStatus": "2",
+  "BillingPlanType": "72",
+  "AdoptingBillingDateID": "2",
+  "BillingPlanBillingRule": "2",
+  "BillingPlanMilestoneUsage": "60672",
+  "BillgPlnDteCorrectionRfndType": "2",
+  "AccountingExchangeRate": 8965.16847,
+  "PostponementReason": "PostponementReason-10360672",
+  "to_BillingPlan": {
+    "SalesOrder": "lan-915194",
+    "BillingPlan": "lan-915194"
+  },
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderBillingPlanItem
+# @name A_SalesOrderBillingPlanItem_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderBillingPlanItem(SalesOrder='m-10360672',BillingPlan='m-10360672',BillingPlanItem='360672')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItem
+# @name A_SalesOrderItem_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItem
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItem
+# @name A_SalesOrderItem_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItem
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "m-30625879",
+  "SalesOrderItem": "625879",
+  "HigherLevelItem": "625879",
+  "HigherLevelItemUsage": "9",
+  "SalesOrderItemCategory": "5879",
+  "SalesOrderItemText": "SalesOrderItemText-30625879",
+  "PurchaseOrderByCustomer": "PurchaseOrderByCustomer-30625879",
+  "PurchaseOrderByShipToParty": "PurchaseOrderByShipToParty-30625879",
+  "UnderlyingPurchaseOrderItem": "625879",
+  "ExternalItemID": "ExternalItemID-30625879",
+  "Material": "Material-30625879",
+  "MaterialByCustomer": "MaterialByCustomer-30625879",
+  "PricingDate": "2011-03-25",
+  "PricingReferenceMaterial": "PricingReferenceMaterial-30625879",
+  "BillingPlan": "n-30625879",
+  "RequestedQuantity": 27014645.295,
+  "RequestedQuantityUnit": "879",
+  "RequestedQuantitySAPUnit": "879",
+  "RequestedQuantityISOUnit": "879",
+  "OrderQuantityUnit": "879",
+  "OrderQuantitySAPUnit": "879",
+  "OrderQuantityISOUnit": "879",
+  "ConfdDelivQtyInOrderQtyUnit": 24316818.341,
+  "ItemGrossWeight": 23343235.291,
+  "ItemNetWeight": 7275332.901,
+  "ItemWeightUnit": "879",
+  "ItemWeightSAPUnit": "879",
+  "ItemWeightISOUnit": "879",
+  "ItemVolume": 23394269.293,
+  "ItemVolumeUnit": "879",
+  "ItemVolumeSAPUnit": "879",
+  "ItemVolumeISOUnit": "879",
+  "TransactionCurrency": "25879",
+  "NetAmount": 25222212.105,
+  "TotalSDDocReferenceStatus": "9",
+  "SDDocReferenceStatus": "9",
+  "MaterialSubstitutionReason": "5879",
+  "MaterialGroup": "-30625879",
+  "MaterialPricingGroup": "79",
+  "AdditionalMaterialGroup1": "879",
+  "AdditionalMaterialGroup2": "879",
+  "AdditionalMaterialGroup3": "879",
+  "AdditionalMaterialGroup4": "879",
+  "AdditionalMaterialGroup5": "879",
+  "BillingDocumentDate": "2012-10-16",
+  "ContractAccount": "unt-30625879",
+  "AdditionalValueDays": "79",
+  "ServicesRenderedDate": "2016-09-14",
+  "Batch": "h-30625879",
+  "ProductionPlant": "5879",
+  "OriginalPlant": "5879",
+  "AltvBsdConfSubstitutionStatus": "9",
+  "StorageLocation": "5879",
+  "DeliveryGroup": "879",
+  "ShippingPoint": "5879",
+  "ShippingType": "79",
+  "DeliveryPriority": "79",
+  "DeliveryDateQuantityIsFixed": false,
+  "DeliveryDateTypeRule": "9",
+  "IncotermsClassification": "879",
+  "IncotermsTransferLocation": "rmsTransferLocation-30625879",
+  "IncotermsLocation1": "IncotermsLocation1-30625879",
+  "IncotermsLocation2": "IncotermsLocation2-30625879",
+  "TaxAmount": 21368342.165,
+  "ProductTaxClassification1": "9",
+  "ProductTaxClassification2": "9",
+  "ProductTaxClassification3": "9",
+  "ProductTaxClassification4": "9",
+  "ProductTaxClassification5": "9",
+  "ProductTaxClassification6": "9",
+  "ProductTaxClassification7": "9",
+  "ProductTaxClassification8": "9",
+  "ProductTaxClassification9": "9",
+  "MatlAccountAssignmentGroup": "79",
+  "CostAmount": 22748466.132,
+  "CustomerPaymentTerms": "5879",
+  "FixedValueDate": "2000-05-31",
+  "CustomerGroup": "79",
+  "SalesDocumentRjcnReason": "79",
+  "ItemBillingBlockReason": "79",
+  "SlsDocIsRlvtForProofOfDeliv": false,
+  "WBSElement": "WBSElement-30625879",
+  "ProfitCenter": "r-30625879",
+  "AccountingExchangeRate": 8901.31347,
+  "ReferenceSDDocument": "t-30625879",
+  "ReferenceSDDocumentItem": "625879",
+  "SDProcessStatus": "9",
+  "DeliveryStatus": "9",
+  "OrderRelatedBillingStatus": "9",
+  "Subtotal1Amount": 14914806.252,
+  "Subtotal2Amount": 28025383.247,
+  "Subtotal3Amount": 14346263.141,
+  "Subtotal4Amount": 10691695.409,
+  "Subtotal5Amount": 8538742.141,
+  "Subtotal6Amount": 12610435.233,
+  "RequirementSegment": "RequirementSegment-30625879",
+  "to_BillingPlan": {
+    "SalesOrder": "n-14601486",
+    "SalesOrderItem": "601486",
+    "BillingPlan": "n-14601486"
+  },
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderItem
+# @name A_SalesOrderItem_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItem(SalesOrder='m-30625879',SalesOrderItem='625879')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "m-30625879",
+  "SalesOrderItem": "625879",
+  "HigherLevelItem": "625879",
+  "HigherLevelItemUsage": "9",
+  "SalesOrderItemCategory": "5879",
+  "SalesOrderItemText": "SalesOrderItemText-30625879",
+  "PurchaseOrderByCustomer": "PurchaseOrderByCustomer-30625879",
+  "PurchaseOrderByShipToParty": "PurchaseOrderByShipToParty-30625879",
+  "UnderlyingPurchaseOrderItem": "625879",
+  "ExternalItemID": "ExternalItemID-30625879",
+  "Material": "Material-30625879",
+  "MaterialByCustomer": "MaterialByCustomer-30625879",
+  "PricingDate": "2011-03-25",
+  "PricingReferenceMaterial": "PricingReferenceMaterial-30625879",
+  "BillingPlan": "n-30625879",
+  "RequestedQuantity": 27014645.295,
+  "RequestedQuantityUnit": "879",
+  "RequestedQuantitySAPUnit": "879",
+  "RequestedQuantityISOUnit": "879",
+  "OrderQuantityUnit": "879",
+  "OrderQuantitySAPUnit": "879",
+  "OrderQuantityISOUnit": "879",
+  "ConfdDelivQtyInOrderQtyUnit": 24316818.341,
+  "ItemGrossWeight": 23343235.291,
+  "ItemNetWeight": 7275332.901,
+  "ItemWeightUnit": "879",
+  "ItemWeightSAPUnit": "879",
+  "ItemWeightISOUnit": "879",
+  "ItemVolume": 23394269.293,
+  "ItemVolumeUnit": "879",
+  "ItemVolumeSAPUnit": "879",
+  "ItemVolumeISOUnit": "879",
+  "TransactionCurrency": "25879",
+  "NetAmount": 25222212.105,
+  "TotalSDDocReferenceStatus": "9",
+  "SDDocReferenceStatus": "9",
+  "MaterialSubstitutionReason": "5879",
+  "MaterialGroup": "-30625879",
+  "MaterialPricingGroup": "79",
+  "AdditionalMaterialGroup1": "879",
+  "AdditionalMaterialGroup2": "879",
+  "AdditionalMaterialGroup3": "879",
+  "AdditionalMaterialGroup4": "879",
+  "AdditionalMaterialGroup5": "879",
+  "BillingDocumentDate": "2012-10-16",
+  "ContractAccount": "unt-30625879",
+  "AdditionalValueDays": "79",
+  "ServicesRenderedDate": "2016-09-14",
+  "Batch": "h-30625879",
+  "ProductionPlant": "5879",
+  "OriginalPlant": "5879",
+  "AltvBsdConfSubstitutionStatus": "9",
+  "StorageLocation": "5879",
+  "DeliveryGroup": "879",
+  "ShippingPoint": "5879",
+  "ShippingType": "79",
+  "DeliveryPriority": "79",
+  "DeliveryDateQuantityIsFixed": false,
+  "DeliveryDateTypeRule": "9",
+  "IncotermsClassification": "879",
+  "IncotermsTransferLocation": "rmsTransferLocation-30625879",
+  "IncotermsLocation1": "IncotermsLocation1-30625879",
+  "IncotermsLocation2": "IncotermsLocation2-30625879",
+  "TaxAmount": 21368342.165,
+  "ProductTaxClassification1": "9",
+  "ProductTaxClassification2": "9",
+  "ProductTaxClassification3": "9",
+  "ProductTaxClassification4": "9",
+  "ProductTaxClassification5": "9",
+  "ProductTaxClassification6": "9",
+  "ProductTaxClassification7": "9",
+  "ProductTaxClassification8": "9",
+  "ProductTaxClassification9": "9",
+  "MatlAccountAssignmentGroup": "79",
+  "CostAmount": 22748466.132,
+  "CustomerPaymentTerms": "5879",
+  "FixedValueDate": "2000-05-31",
+  "CustomerGroup": "79",
+  "SalesDocumentRjcnReason": "79",
+  "ItemBillingBlockReason": "79",
+  "SlsDocIsRlvtForProofOfDeliv": false,
+  "WBSElement": "WBSElement-30625879",
+  "ProfitCenter": "r-30625879",
+  "AccountingExchangeRate": 8901.31347,
+  "ReferenceSDDocument": "t-30625879",
+  "ReferenceSDDocumentItem": "625879",
+  "SDProcessStatus": "9",
+  "DeliveryStatus": "9",
+  "OrderRelatedBillingStatus": "9",
+  "Subtotal1Amount": 14914806.252,
+  "Subtotal2Amount": 28025383.247,
+  "Subtotal3Amount": 14346263.141,
+  "Subtotal4Amount": 10691695.409,
+  "Subtotal5Amount": 8538742.141,
+  "Subtotal6Amount": 12610435.233,
+  "RequirementSegment": "RequirementSegment-30625879",
+  "to_BillingPlan": {
+    "SalesOrder": "n-14601486",
+    "SalesOrderItem": "601486",
+    "BillingPlan": "n-14601486"
+  },
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderItem
+# @name A_SalesOrderItem_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItem(SalesOrder='m-30625879',SalesOrderItem='625879')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItemBillingPlan
+# @name A_SalesOrderItemBillingPlan_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemBillingPlan
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItemBillingPlan
+# @name A_SalesOrderItemBillingPlan_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemBillingPlan
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "n-14601486",
+  "SalesOrderItem": "601486",
+  "BillingPlan": "n-14601486",
+  "BillingPlanIsInHeader": true,
+  "BillingPlanStartDate": "2009-12-04",
+  "BillingPlanStartDateRule": "86",
+  "ReferenceBillingPlan": "n-14601486",
+  "BillingPlanCategory": "6",
+  "BillingPlanType": "86",
+  "BillingPlanEndDate": "2008-08-19",
+  "BillingPlanEndDateRule": "86",
+  "BillingPlanSearchTerm": "m-14601486",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SalesOrderItemBillingPlan
+# @name A_SalesOrderItemBillingPlan_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemBillingPlan(SalesOrder='n-14601486',SalesOrderItem='601486',BillingPlan='n-14601486')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "n-14601486",
+  "SalesOrderItem": "601486",
+  "BillingPlan": "n-14601486",
+  "BillingPlanIsInHeader": true,
+  "BillingPlanStartDate": "2009-12-04",
+  "BillingPlanStartDateRule": "86",
+  "ReferenceBillingPlan": "n-14601486",
+  "BillingPlanCategory": "6",
+  "BillingPlanType": "86",
+  "BillingPlanEndDate": "2008-08-19",
+  "BillingPlanEndDateRule": "86",
+  "BillingPlanSearchTerm": "m-14601486",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SalesOrderItemBillingPlan
+# @name A_SalesOrderItemBillingPlan_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemBillingPlan(SalesOrder='n-14601486',SalesOrderItem='601486',BillingPlan='n-14601486')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SlsOrderItemBillingPlanItem
+# @name A_SlsOrderItemBillingPlanItem_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SlsOrderItemBillingPlanItem
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SlsOrderItemBillingPlanItem
+# @name A_SlsOrderItemBillingPlanItem_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SlsOrderItemBillingPlanItem
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "m-17091716",
+  "SalesOrderItem": "091716",
+  "BillingPlan": "m-17091716",
+  "BillingPlanItem": "091716",
+  "BillingPlanDateCategory": "16",
+  "BillingPlanBillingDate": "2011-05-28",
+  "BillingPlanAmount": 19885916.118,
+  "TransactionCurrency": "91716",
+  "BillingPlanAmountPercent": 233.13,
+  "CustomerPaymentTerms": "1716",
+  "ProposedBillingDocumentType": "1716",
+  "BillingPlanDateDescriptionCode": "1716",
+  "BillingBlockReason": "16",
+  "BillingPlanServiceStartDate": "2002-09-23",
+  "BillingPlanServiceEndDate": "2017-02-19",
+  "BillingPlanRelatedBillgStatus": "6",
+  "BillingPlanType": "16",
+  "AdoptingBillingDateID": "6",
+  "BillingPlanBillingRule": "6",
+  "BillingPlanMilestoneUsage": "91716",
+  "BillgPlnDteCorrectionRfndType": "6",
+  "AccountingExchangeRate": 4331.29579,
+  "PostponementReason": "PostponementReason-17091716",
+  "to_BillingPlan": {
+    "SalesOrder": "n-14601486",
+    "SalesOrderItem": "601486",
+    "BillingPlan": "n-14601486"
+  },
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SlsOrderItemBillingPlanItem
+# @name A_SlsOrderItemBillingPlanItem_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SlsOrderItemBillingPlanItem(SalesOrder='m-17091716',SalesOrderItem='091716',BillingPlan='m-17091716',BillingPlanItem='091716')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "m-17091716",
+  "SalesOrderItem": "091716",
+  "BillingPlan": "m-17091716",
+  "BillingPlanItem": "091716",
+  "BillingPlanDateCategory": "16",
+  "BillingPlanBillingDate": "2011-05-28",
+  "BillingPlanAmount": 19885916.118,
+  "TransactionCurrency": "91716",
+  "BillingPlanAmountPercent": 233.13,
+  "CustomerPaymentTerms": "1716",
+  "ProposedBillingDocumentType": "1716",
+  "BillingPlanDateDescriptionCode": "1716",
+  "BillingBlockReason": "16",
+  "BillingPlanServiceStartDate": "2002-09-23",
+  "BillingPlanServiceEndDate": "2017-02-19",
+  "BillingPlanRelatedBillgStatus": "6",
+  "BillingPlanType": "16",
+  "AdoptingBillingDateID": "6",
+  "BillingPlanBillingRule": "6",
+  "BillingPlanMilestoneUsage": "91716",
+  "BillgPlnDteCorrectionRfndType": "6",
+  "AccountingExchangeRate": 4331.29579,
+  "PostponementReason": "PostponementReason-17091716",
+  "to_BillingPlan": {
+    "SalesOrder": "n-14601486",
+    "SalesOrderItem": "601486",
+    "BillingPlan": "n-14601486"
+  },
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SlsOrderItemBillingPlanItem
+# @name A_SlsOrderItemBillingPlanItem_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SlsOrderItemBillingPlanItem(SalesOrder='m-17091716',SalesOrderItem='091716',BillingPlan='m-17091716',BillingPlanItem='091716')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItemPartner
+# @name A_SalesOrderItemPartner_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemPartner
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItemPartner
+# @name A_SalesOrderItemPartner_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemPartner
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "r-14884795",
+  "SalesOrderItem": "884795",
+  "PartnerFunction": "95",
+  "PartnerFunctionInternalCode": "95",
+  "Customer": "r-14884795",
+  "Supplier": "r-14884795",
+  "Personnel": "14884795",
+  "ContactPerson": "n-14884795",
+  "ReferenceBusinessPartner": "r-14884795",
+  "AddressID": "D-14884795",
+  "VATRegistration": "egistration-14884795",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SalesOrderItemPartner
+# @name A_SalesOrderItemPartner_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemPartner(SalesOrder='r-14884795',SalesOrderItem='884795',PartnerFunction='95')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "r-14884795",
+  "SalesOrderItem": "884795",
+  "PartnerFunction": "95",
+  "PartnerFunctionInternalCode": "95",
+  "Customer": "r-14884795",
+  "Supplier": "r-14884795",
+  "Personnel": "14884795",
+  "ContactPerson": "n-14884795",
+  "ReferenceBusinessPartner": "r-14884795",
+  "AddressID": "D-14884795",
+  "VATRegistration": "egistration-14884795",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SalesOrderItemPartner
+# @name A_SalesOrderItemPartner_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemPartner(SalesOrder='r-14884795',SalesOrderItem='884795',PartnerFunction='95')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItemPartnerAddress
+# @name A_SalesOrderItemPartnerAddress_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemPartnerAddress
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItemPartnerAddress
+# @name A_SalesOrderItemPartnerAddress_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemPartnerAddress
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "ss-1139572",
+  "SalesOrderItem": "139572",
+  "PartnerFunction": "72",
+  "AddressRepresentationCode": "2",
+  "CorrespondenceLanguage": "72",
+  "AddresseeFullName": "AddresseeFullName-1139572",
+  "OrganizationName1": "OrganizationName1-1139572",
+  "OrganizationName2": "OrganizationName2-1139572",
+  "OrganizationName3": "OrganizationName3-1139572",
+  "OrganizationName4": "OrganizationName4-1139572",
+  "CityName": "CityName-1139572",
+  "DistrictName": "DistrictName-1139572",
+  "PostalCode": "de-1139572",
+  "StreetName": "StreetName-1139572",
+  "StreetPrefixName1": "StreetPrefixName1-1139572",
+  "StreetPrefixName2": "StreetPrefixName2-1139572",
+  "StreetSuffixName1": "StreetSuffixName1-1139572",
+  "StreetSuffixName2": "StreetSuffixName2-1139572",
+  "HouseNumber": "er-1139572",
+  "Country": "572",
+  "Region": "572",
+  "FormOfAddress": "9572",
+  "TaxJurisdiction": "diction-1139572",
+  "TransportZone": "ne-1139572",
+  "POBox": "ox-1139572",
+  "POBoxPostalCode": "de-1139572",
+  "EmailAddress": "EmailAddress-1139572",
+  "MobilePhoneCountry": "572",
+  "MobileNumber": "MobileNumber-1139572",
+  "PhoneNumberCountry": "572",
+  "PhoneNumber": "PhoneNumber-1139572",
+  "PhoneExtensionNumber": "er-1139572",
+  "FaxNumberCountry": "572",
+  "FaxAreaCodeSubscriberNumber": "eaCodeSubscriberNumber-1139572",
+  "FaxExtensionNumber": "er-1139572",
+  "to_Partner": {
+    "SalesOrder": "r-14884795",
+    "SalesOrderItem": "884795",
+    "PartnerFunction": "95"
+  },
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SalesOrderItemPartnerAddress
+# @name A_SalesOrderItemPartnerAddress_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemPartnerAddress(SalesOrder='ss-1139572',SalesOrderItem='139572',PartnerFunction='72',AddressRepresentationCode='2')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "ss-1139572",
+  "SalesOrderItem": "139572",
+  "PartnerFunction": "72",
+  "AddressRepresentationCode": "2",
+  "CorrespondenceLanguage": "72",
+  "AddresseeFullName": "AddresseeFullName-1139572",
+  "OrganizationName1": "OrganizationName1-1139572",
+  "OrganizationName2": "OrganizationName2-1139572",
+  "OrganizationName3": "OrganizationName3-1139572",
+  "OrganizationName4": "OrganizationName4-1139572",
+  "CityName": "CityName-1139572",
+  "DistrictName": "DistrictName-1139572",
+  "PostalCode": "de-1139572",
+  "StreetName": "StreetName-1139572",
+  "StreetPrefixName1": "StreetPrefixName1-1139572",
+  "StreetPrefixName2": "StreetPrefixName2-1139572",
+  "StreetSuffixName1": "StreetSuffixName1-1139572",
+  "StreetSuffixName2": "StreetSuffixName2-1139572",
+  "HouseNumber": "er-1139572",
+  "Country": "572",
+  "Region": "572",
+  "FormOfAddress": "9572",
+  "TaxJurisdiction": "diction-1139572",
+  "TransportZone": "ne-1139572",
+  "POBox": "ox-1139572",
+  "POBoxPostalCode": "de-1139572",
+  "EmailAddress": "EmailAddress-1139572",
+  "MobilePhoneCountry": "572",
+  "MobileNumber": "MobileNumber-1139572",
+  "PhoneNumberCountry": "572",
+  "PhoneNumber": "PhoneNumber-1139572",
+  "PhoneExtensionNumber": "er-1139572",
+  "FaxNumberCountry": "572",
+  "FaxAreaCodeSubscriberNumber": "eaCodeSubscriberNumber-1139572",
+  "FaxExtensionNumber": "er-1139572",
+  "to_Partner": {
+    "SalesOrder": "r-14884795",
+    "SalesOrderItem": "884795",
+    "PartnerFunction": "95"
+  },
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SalesOrderItemPartnerAddress
+# @name A_SalesOrderItemPartnerAddress_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemPartnerAddress(SalesOrder='ss-1139572',SalesOrderItem='139572',PartnerFunction='72',AddressRepresentationCode='2')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItmPrecdgProcFlow
+# @name A_SalesOrderItmPrecdgProcFlow_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItmPrecdgProcFlow
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItmPrecdgProcFlow
+# @name A_SalesOrderItmPrecdgProcFlow_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItmPrecdgProcFlow
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "w-20225820",
+  "SalesOrderItem": "225820",
+  "DocRelationshipUUID": "20225820-0283-456e-acae-1967597c4e54",
+  "PrecedingDocument": "t-20225820",
+  "PrecedingDocumentItem": "225820",
+  "PrecedingDocumentCategory": "5820",
+  "ProcessFlowLevel": "20",
+  "RelatedProcFlowDocStsFieldName": "ocFlowDocStsFieldName-20225820",
+  "SDProcessStatus": "0",
+  "AccountingTransferStatus": "0",
+  "PrelimBillingDocumentStatus": "0",
+  "CreationDate": "2009-05-02",
+  "CreationTime": "22:59:53",
+  "LastChangeDate": "2013-01-12",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SalesOrderItmPrecdgProcFlow
+# @name A_SalesOrderItmPrecdgProcFlow_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItmPrecdgProcFlow(SalesOrder='w-20225820',SalesOrderItem='225820',DocRelationshipUUID=20225820-0283-456e-acae-1967597c4e54)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "w-20225820",
+  "SalesOrderItem": "225820",
+  "DocRelationshipUUID": "20225820-0283-456e-acae-1967597c4e54",
+  "PrecedingDocument": "t-20225820",
+  "PrecedingDocumentItem": "225820",
+  "PrecedingDocumentCategory": "5820",
+  "ProcessFlowLevel": "20",
+  "RelatedProcFlowDocStsFieldName": "ocFlowDocStsFieldName-20225820",
+  "SDProcessStatus": "0",
+  "AccountingTransferStatus": "0",
+  "PrelimBillingDocumentStatus": "0",
+  "CreationDate": "2009-05-02",
+  "CreationTime": "22:59:53",
+  "LastChangeDate": "2013-01-12",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SalesOrderItmPrecdgProcFlow
+# @name A_SalesOrderItmPrecdgProcFlow_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItmPrecdgProcFlow(SalesOrder='w-20225820',SalesOrderItem='225820',DocRelationshipUUID=20225820-0283-456e-acae-1967597c4e54)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItemPrElement
+# @name A_SalesOrderItemPrElement_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemPrElement
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItemPrElement
+# @name A_SalesOrderItemPrElement_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemPrElement
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "nt-8726758",
+  "SalesOrderItem": "726758",
+  "PricingProcedureStep": "758",
+  "PricingProcedureCounter": "758",
+  "ConditionType": "6758",
+  "PricingDateTime": "teTime-8726758",
+  "PriceConditionDeterminationDte": "2007-04-27",
+  "ConditionCalculationType": "758",
+  "ConditionBaseValue": 21515280.26951794,
+  "ConditionRateValue": 4815390.10659934,
+  "ConditionCurrency": "26758",
+  "ConditionQuantity": 76071,
+  "ConditionQuantityUnit": "758",
+  "ConditionQuantitySAPUnit": "758",
+  "ConditionQuantityISOUnit": "758",
+  "ConditionCategory": "8",
+  "ConditionIsForStatistics": true,
+  "PricingScaleType": "8",
+  "IsRelevantForAccrual": true,
+  "CndnIsRelevantForInvoiceList": "8",
+  "ConditionOrigin": "8",
+  "IsGroupCondition": "8",
+  "ConditionRecord": "rd-8726758",
+  "ConditionSequentialNumber": "758",
+  "TaxCode": "58",
+  "WithholdingTaxCode": "58",
+  "CndnRoundingOffDiffAmount": 698.303,
+  "ConditionAmount": 16344435.86,
+  "TransactionCurrency": "26758",
+  "ConditionControl": "8",
+  "ConditionInactiveReason": "8",
+  "ConditionClass": "8",
+  "PrcgProcedureCounterForHeader": "758",
+  "FactorForConditionBasisValue": 7.20806542,
+  "StructureCondition": "8",
+  "PeriodFactorForCndnBasisValue": 76.15033436,
+  "PricingScaleBasis": "758",
+  "ConditionScaleBasisValue": 21921147.18373,
+  "ConditionScaleBasisUnit": "758",
+  "ConditionScaleBasisCurrency": "26758",
+  "CndnIsRelevantForIntcoBilling": true,
+  "ConditionIsManuallyChanged": true,
+  "ConditionIsForConfiguration": true,
+  "VariantCondition": "VariantCondition-8726758",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SalesOrderItemPrElement
+# @name A_SalesOrderItemPrElement_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemPrElement(SalesOrder='nt-8726758',SalesOrderItem='726758',PricingProcedureStep='758',PricingProcedureCounter='758')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "nt-8726758",
+  "SalesOrderItem": "726758",
+  "PricingProcedureStep": "758",
+  "PricingProcedureCounter": "758",
+  "ConditionType": "6758",
+  "PricingDateTime": "teTime-8726758",
+  "PriceConditionDeterminationDte": "2007-04-27",
+  "ConditionCalculationType": "758",
+  "ConditionBaseValue": 21515280.26951794,
+  "ConditionRateValue": 4815390.10659934,
+  "ConditionCurrency": "26758",
+  "ConditionQuantity": 76071,
+  "ConditionQuantityUnit": "758",
+  "ConditionQuantitySAPUnit": "758",
+  "ConditionQuantityISOUnit": "758",
+  "ConditionCategory": "8",
+  "ConditionIsForStatistics": true,
+  "PricingScaleType": "8",
+  "IsRelevantForAccrual": true,
+  "CndnIsRelevantForInvoiceList": "8",
+  "ConditionOrigin": "8",
+  "IsGroupCondition": "8",
+  "ConditionRecord": "rd-8726758",
+  "ConditionSequentialNumber": "758",
+  "TaxCode": "58",
+  "WithholdingTaxCode": "58",
+  "CndnRoundingOffDiffAmount": 698.303,
+  "ConditionAmount": 16344435.86,
+  "TransactionCurrency": "26758",
+  "ConditionControl": "8",
+  "ConditionInactiveReason": "8",
+  "ConditionClass": "8",
+  "PrcgProcedureCounterForHeader": "758",
+  "FactorForConditionBasisValue": 7.20806542,
+  "StructureCondition": "8",
+  "PeriodFactorForCndnBasisValue": 76.15033436,
+  "PricingScaleBasis": "758",
+  "ConditionScaleBasisValue": 21921147.18373,
+  "ConditionScaleBasisUnit": "758",
+  "ConditionScaleBasisCurrency": "26758",
+  "CndnIsRelevantForIntcoBilling": true,
+  "ConditionIsManuallyChanged": true,
+  "ConditionIsForConfiguration": true,
+  "VariantCondition": "VariantCondition-8726758",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SalesOrderItemPrElement
+# @name A_SalesOrderItemPrElement_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemPrElement(SalesOrder='nt-8726758',SalesOrderItem='726758',PricingProcedureStep='758',PricingProcedureCounter='758')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItemRelatedObject
+# @name A_SalesOrderItemRelatedObject_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemRelatedObject
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItemRelatedObject
+# @name A_SalesOrderItemRelatedObject_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemRelatedObject
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "t-25067918",
+  "SalesOrderItem": "067918",
+  "SDDocRelatedObjectSequenceNmbr": "7918",
+  "SDDocumentRelatedObjectType": "67918",
+  "SDDocRelatedObjectSystem": "SDDocRelatedObjectSystem-25067918",
+  "SDDocRelatedObjectReference1": "SDDocRelatedObjectReference1-25067918",
+  "SDDocRelatedObjectReference2": "SDDocRelatedObjectReference2-25067918",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SalesOrderItemRelatedObject
+# @name A_SalesOrderItemRelatedObject_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemRelatedObject(SalesOrder='t-25067918',SalesOrderItem='067918',SDDocRelatedObjectSequenceNmbr='7918')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "t-25067918",
+  "SalesOrderItem": "067918",
+  "SDDocRelatedObjectSequenceNmbr": "7918",
+  "SDDocumentRelatedObjectType": "67918",
+  "SDDocRelatedObjectSystem": "SDDocRelatedObjectSystem-25067918",
+  "SDDocRelatedObjectReference1": "SDDocRelatedObjectReference1-25067918",
+  "SDDocRelatedObjectReference2": "SDDocRelatedObjectReference2-25067918",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SalesOrderItemRelatedObject
+# @name A_SalesOrderItemRelatedObject_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemRelatedObject(SalesOrder='t-25067918',SalesOrderItem='067918',SDDocRelatedObjectSequenceNmbr='7918')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderScheduleLine
+# @name A_SalesOrderScheduleLine_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderScheduleLine
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderScheduleLine
+# @name A_SalesOrderScheduleLine_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderScheduleLine
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "e-13009675",
+  "SalesOrderItem": "009675",
+  "ScheduleLine": "9675",
+  "RequestedDeliveryDate": "2010-04-27",
+  "ConfirmedDeliveryDate": "2019-06-16",
+  "OrderQuantityUnit": "675",
+  "OrderQuantitySAPUnit": "675",
+  "OrderQuantityISOUnit": "675",
+  "ScheduleLineOrderQuantity": 28955824.522,
+  "ConfdOrderQtyByMatlAvailCheck": 18100057.273,
+  "DeliveredQtyInOrderQtyUnit": 28260777.201,
+  "OpenConfdDelivQtyInOrdQtyUnit": 29963076.278,
+  "CorrectedQtyInOrderQtyUnit": 22708000.28,
+  "DelivBlockReasonForSchedLine": "75"
+}
+
+
+### A_SalesOrderScheduleLine
+# @name A_SalesOrderScheduleLine_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderScheduleLine(SalesOrder='e-13009675',SalesOrderItem='009675',ScheduleLine='9675')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "e-13009675",
+  "SalesOrderItem": "009675",
+  "ScheduleLine": "9675",
+  "RequestedDeliveryDate": "2010-04-27",
+  "ConfirmedDeliveryDate": "2019-06-16",
+  "OrderQuantityUnit": "675",
+  "OrderQuantitySAPUnit": "675",
+  "OrderQuantityISOUnit": "675",
+  "ScheduleLineOrderQuantity": 28955824.522,
+  "ConfdOrderQtyByMatlAvailCheck": 18100057.273,
+  "DeliveredQtyInOrderQtyUnit": 28260777.201,
+  "OpenConfdDelivQtyInOrdQtyUnit": 29963076.278,
+  "CorrectedQtyInOrderQtyUnit": 22708000.28,
+  "DelivBlockReasonForSchedLine": "75"
+}
+
+
+### A_SalesOrderScheduleLine
+# @name A_SalesOrderScheduleLine_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderScheduleLine(SalesOrder='e-13009675',SalesOrderItem='009675',ScheduleLine='9675')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItmSubsqntProcFlow
+# @name A_SalesOrderItmSubsqntProcFlow_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItmSubsqntProcFlow
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItmSubsqntProcFlow
+# @name A_SalesOrderItmSubsqntProcFlow_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItmSubsqntProcFlow
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "w-14043451",
+  "SalesOrderItem": "043451",
+  "DocRelationshipUUID": "14043451-6d31-433b-acf9-891d63c273e8",
+  "SubsequentDocument": "t-14043451",
+  "SubsequentDocumentItem": "043451",
+  "SubsequentDocumentCategory": "3451",
+  "ProcessFlowLevel": "51",
+  "RelatedProcFlowDocStsFieldName": "ocFlowDocStsFieldName-14043451",
+  "SDProcessStatus": "1",
+  "AccountingTransferStatus": "1",
+  "PrelimBillingDocumentStatus": "1",
+  "SubsqntDocItmPrecdgDocument": "t-14043451",
+  "SubsqntDocItmPrecdgDocItem": "043451",
+  "SubsqntDocItmPrecdgDocCategory": "3451",
+  "CreationDate": "2001-09-02",
+  "CreationTime": "22:59:53",
+  "LastChangeDate": "2017-05-22",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SalesOrderItmSubsqntProcFlow
+# @name A_SalesOrderItmSubsqntProcFlow_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItmSubsqntProcFlow(SalesOrder='w-14043451',SalesOrderItem='043451',DocRelationshipUUID=14043451-6d31-433b-acf9-891d63c273e8)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "w-14043451",
+  "SalesOrderItem": "043451",
+  "DocRelationshipUUID": "14043451-6d31-433b-acf9-891d63c273e8",
+  "SubsequentDocument": "t-14043451",
+  "SubsequentDocumentItem": "043451",
+  "SubsequentDocumentCategory": "3451",
+  "ProcessFlowLevel": "51",
+  "RelatedProcFlowDocStsFieldName": "ocFlowDocStsFieldName-14043451",
+  "SDProcessStatus": "1",
+  "AccountingTransferStatus": "1",
+  "PrelimBillingDocumentStatus": "1",
+  "SubsqntDocItmPrecdgDocument": "t-14043451",
+  "SubsqntDocItmPrecdgDocItem": "043451",
+  "SubsqntDocItmPrecdgDocCategory": "3451",
+  "CreationDate": "2001-09-02",
+  "CreationTime": "22:59:53",
+  "LastChangeDate": "2017-05-22",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SalesOrderItmSubsqntProcFlow
+# @name A_SalesOrderItmSubsqntProcFlow_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItmSubsqntProcFlow(SalesOrder='w-14043451',SalesOrderItem='043451',DocRelationshipUUID=14043451-6d31-433b-acf9-891d63c273e8)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItemText
+# @name A_SalesOrderItemText_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemText
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderItemText
+# @name A_SalesOrderItemText_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemText
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "t-12605201",
+  "SalesOrderItem": "605201",
+  "Language": "01",
+  "LongTextID": "5201",
+  "LongText": "LongText-12605201",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SalesOrderItemText
+# @name A_SalesOrderItemText_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemText(SalesOrder='t-12605201',SalesOrderItem='605201',Language='01',LongTextID='5201')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "t-12605201",
+  "SalesOrderItem": "605201",
+  "Language": "01",
+  "LongTextID": "5201",
+  "LongText": "LongText-12605201",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  },
+  "to_SalesOrderItem": {
+    "SalesOrder": "m-30625879",
+    "SalesOrderItem": "625879"
+  }
+}
+
+
+### A_SalesOrderItemText
+# @name A_SalesOrderItemText_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderItemText(SalesOrder='t-12605201',SalesOrderItem='605201',Language='01',LongTextID='5201')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderHeaderPartner
+# @name A_SalesOrderHeaderPartner_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderHeaderPartner
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderHeaderPartner
+# @name A_SalesOrderHeaderPartner_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderHeaderPartner
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "er-8612033",
+  "PartnerFunction": "33",
+  "PartnerFunctionInternalCode": "33",
+  "Customer": "er-8612033",
+  "Supplier": "er-8612033",
+  "Personnel": "-8612033",
+  "ContactPerson": "on-8612033",
+  "ReferenceBusinessPartner": "er-8612033",
+  "AddressID": "ID-8612033",
+  "VATRegistration": "Registration-8612033",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderHeaderPartner
+# @name A_SalesOrderHeaderPartner_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderHeaderPartner(SalesOrder='er-8612033',PartnerFunction='33')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "er-8612033",
+  "PartnerFunction": "33",
+  "PartnerFunctionInternalCode": "33",
+  "Customer": "er-8612033",
+  "Supplier": "er-8612033",
+  "Personnel": "-8612033",
+  "ContactPerson": "on-8612033",
+  "ReferenceBusinessPartner": "er-8612033",
+  "AddressID": "ID-8612033",
+  "VATRegistration": "Registration-8612033",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderHeaderPartner
+# @name A_SalesOrderHeaderPartner_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderHeaderPartner(SalesOrder='er-8612033',PartnerFunction='33')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderPartnerAddress
+# @name A_SalesOrderPartnerAddress_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderPartnerAddress
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderPartnerAddress
+# @name A_SalesOrderPartnerAddress_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderPartnerAddress
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "ss-1658373",
+  "PartnerFunction": "73",
+  "AddressRepresentationCode": "3",
+  "CorrespondenceLanguage": "73",
+  "AddresseeFullName": "AddresseeFullName-1658373",
+  "OrganizationName1": "OrganizationName1-1658373",
+  "OrganizationName2": "OrganizationName2-1658373",
+  "OrganizationName3": "OrganizationName3-1658373",
+  "OrganizationName4": "OrganizationName4-1658373",
+  "CityName": "CityName-1658373",
+  "DistrictName": "DistrictName-1658373",
+  "PostalCode": "de-1658373",
+  "StreetPrefixName1": "StreetPrefixName1-1658373",
+  "StreetPrefixName2": "StreetPrefixName2-1658373",
+  "StreetName": "StreetName-1658373",
+  "StreetSuffixName1": "StreetSuffixName1-1658373",
+  "StreetSuffixName2": "StreetSuffixName2-1658373",
+  "HouseNumber": "er-1658373",
+  "Country": "373",
+  "Region": "373",
+  "FormOfAddress": "8373",
+  "TaxJurisdiction": "diction-1658373",
+  "TransportZone": "ne-1658373",
+  "POBox": "ox-1658373",
+  "POBoxPostalCode": "de-1658373",
+  "EmailAddress": "EmailAddress-1658373",
+  "MobilePhoneCountry": "373",
+  "MobileNumber": "MobileNumber-1658373",
+  "PhoneNumberCountry": "373",
+  "PhoneNumber": "PhoneNumber-1658373",
+  "PhoneExtensionNumber": "er-1658373",
+  "FaxNumberCountry": "373",
+  "FaxAreaCodeSubscriberNumber": "eaCodeSubscriberNumber-1658373",
+  "FaxExtensionNumber": "er-1658373",
+  "to_Partner": {
+    "SalesOrder": "er-8612033",
+    "PartnerFunction": "33"
+  },
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderPartnerAddress
+# @name A_SalesOrderPartnerAddress_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderPartnerAddress(SalesOrder='ss-1658373',PartnerFunction='73',AddressRepresentationCode='3')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "ss-1658373",
+  "PartnerFunction": "73",
+  "AddressRepresentationCode": "3",
+  "CorrespondenceLanguage": "73",
+  "AddresseeFullName": "AddresseeFullName-1658373",
+  "OrganizationName1": "OrganizationName1-1658373",
+  "OrganizationName2": "OrganizationName2-1658373",
+  "OrganizationName3": "OrganizationName3-1658373",
+  "OrganizationName4": "OrganizationName4-1658373",
+  "CityName": "CityName-1658373",
+  "DistrictName": "DistrictName-1658373",
+  "PostalCode": "de-1658373",
+  "StreetPrefixName1": "StreetPrefixName1-1658373",
+  "StreetPrefixName2": "StreetPrefixName2-1658373",
+  "StreetName": "StreetName-1658373",
+  "StreetSuffixName1": "StreetSuffixName1-1658373",
+  "StreetSuffixName2": "StreetSuffixName2-1658373",
+  "HouseNumber": "er-1658373",
+  "Country": "373",
+  "Region": "373",
+  "FormOfAddress": "8373",
+  "TaxJurisdiction": "diction-1658373",
+  "TransportZone": "ne-1658373",
+  "POBox": "ox-1658373",
+  "POBoxPostalCode": "de-1658373",
+  "EmailAddress": "EmailAddress-1658373",
+  "MobilePhoneCountry": "373",
+  "MobileNumber": "MobileNumber-1658373",
+  "PhoneNumberCountry": "373",
+  "PhoneNumber": "PhoneNumber-1658373",
+  "PhoneExtensionNumber": "er-1658373",
+  "FaxNumberCountry": "373",
+  "FaxAreaCodeSubscriberNumber": "eaCodeSubscriberNumber-1658373",
+  "FaxExtensionNumber": "er-1658373",
+  "to_Partner": {
+    "SalesOrder": "er-8612033",
+    "PartnerFunction": "33"
+  },
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderPartnerAddress
+# @name A_SalesOrderPartnerAddress_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderPartnerAddress(SalesOrder='ss-1658373',PartnerFunction='73',AddressRepresentationCode='3')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SlsOrdPaymentPlanItemDetails
+# @name A_SlsOrdPaymentPlanItemDetails_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SlsOrdPaymentPlanItemDetails
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SlsOrdPaymentPlanItemDetails
+# @name A_SlsOrdPaymentPlanItemDetails_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SlsOrdPaymentPlanItemDetails
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "s-25163979",
+  "PaymentPlanItem": "163979",
+  "PaymentPlan": "n-25163979",
+  "ElectronicPaymentType": "3979",
+  "ElectronicPayment": "lectronicPayment-25163979",
+  "EPaytValidityStartDate": "2011-11-01",
+  "EPaytValidityEndDate": "2001-07-10",
+  "ElectronicPaymentHolderName": "ElectronicPaymentHolderName-25163979",
+  "AuthorizedAmountInAuthznCrcy": 18880463.562,
+  "AuthorizationCurrency": "63979",
+  "AuthorizationByDigitalPaytSrvc": "c-25163979",
+  "AuthorizationByAcquirer": "quirer-25163979",
+  "AuthorizationDate": "2012-10-02",
+  "AuthorizationTime": "22:59:53",
+  "AuthorizationStatusName": "AuthorizationStatusName-25163979",
+  "EPaytByDigitalPaymentSrvc": "gitalPaymentSrvc-25163979",
+  "ElectronicPaymentCallStatus": "9",
+  "EPaytAuthorizationResult": "9",
+  "EPaytToBeAuthorizedAmount": 8385872.108,
+  "EPaytAuthorizationIsExpired": false,
+  "EPaytAmountIsChanged": false,
+  "PreauthorizationIsRequested": false,
+  "PaymentServiceProvider": "3979",
+  "PaymentByPaymentServicePrvdr": "PaymentByPaymentServicePrvdr-25163979",
+  "TransactionByPaytSrvcPrvdr": "TransactionByPaytSrvcPrvdr-25163979",
+  "MerchantByClearingHouse": "gHouse-25163979",
+  "PaymentCardAuthznRelationID": "PaymentCardAuthznRelationID-25163979",
+  "MaximumToBeAuthorizedAmount": 9077390.232,
+  "PaytPlnForAuthorizationItem": "m-25163979",
+  "PaytPlnItmForAuthorizationItem": "163979",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SlsOrdPaymentPlanItemDetails
+# @name A_SlsOrdPaymentPlanItemDetails_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SlsOrdPaymentPlanItemDetails(SalesOrder='s-25163979',PaymentPlanItem='163979')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "s-25163979",
+  "PaymentPlanItem": "163979",
+  "PaymentPlan": "n-25163979",
+  "ElectronicPaymentType": "3979",
+  "ElectronicPayment": "lectronicPayment-25163979",
+  "EPaytValidityStartDate": "2011-11-01",
+  "EPaytValidityEndDate": "2001-07-10",
+  "ElectronicPaymentHolderName": "ElectronicPaymentHolderName-25163979",
+  "AuthorizedAmountInAuthznCrcy": 18880463.562,
+  "AuthorizationCurrency": "63979",
+  "AuthorizationByDigitalPaytSrvc": "c-25163979",
+  "AuthorizationByAcquirer": "quirer-25163979",
+  "AuthorizationDate": "2012-10-02",
+  "AuthorizationTime": "22:59:53",
+  "AuthorizationStatusName": "AuthorizationStatusName-25163979",
+  "EPaytByDigitalPaymentSrvc": "gitalPaymentSrvc-25163979",
+  "ElectronicPaymentCallStatus": "9",
+  "EPaytAuthorizationResult": "9",
+  "EPaytToBeAuthorizedAmount": 8385872.108,
+  "EPaytAuthorizationIsExpired": false,
+  "EPaytAmountIsChanged": false,
+  "PreauthorizationIsRequested": false,
+  "PaymentServiceProvider": "3979",
+  "PaymentByPaymentServicePrvdr": "PaymentByPaymentServicePrvdr-25163979",
+  "TransactionByPaytSrvcPrvdr": "TransactionByPaytSrvcPrvdr-25163979",
+  "MerchantByClearingHouse": "gHouse-25163979",
+  "PaymentCardAuthznRelationID": "PaymentCardAuthznRelationID-25163979",
+  "MaximumToBeAuthorizedAmount": 9077390.232,
+  "PaytPlnForAuthorizationItem": "m-25163979",
+  "PaytPlnItmForAuthorizationItem": "163979",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SlsOrdPaymentPlanItemDetails
+# @name A_SlsOrdPaymentPlanItemDetails_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SlsOrdPaymentPlanItemDetails(SalesOrder='s-25163979',PaymentPlanItem='163979')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderPrecdgProcFlow
+# @name A_SalesOrderPrecdgProcFlow_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderPrecdgProcFlow
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderPrecdgProcFlow
+# @name A_SalesOrderPrecdgProcFlow_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderPrecdgProcFlow
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "w-21060091",
+  "DocRelationshipUUID": "21060091-2599-4518-b2e9-eec281cf0e3a",
+  "PrecedingDocument": "t-21060091",
+  "PrecedingDocumentCategory": "0091",
+  "ProcessFlowLevel": "91",
+  "OverallSDProcessStatus": "1",
+  "CreationDate": "2010-07-15",
+  "CreationTime": "22:59:53",
+  "LastChangeDate": "2015-05-04",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderPrecdgProcFlow
+# @name A_SalesOrderPrecdgProcFlow_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderPrecdgProcFlow(SalesOrder='w-21060091',DocRelationshipUUID=21060091-2599-4518-b2e9-eec281cf0e3a)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "w-21060091",
+  "DocRelationshipUUID": "21060091-2599-4518-b2e9-eec281cf0e3a",
+  "PrecedingDocument": "t-21060091",
+  "PrecedingDocumentCategory": "0091",
+  "ProcessFlowLevel": "91",
+  "OverallSDProcessStatus": "1",
+  "CreationDate": "2010-07-15",
+  "CreationTime": "22:59:53",
+  "LastChangeDate": "2015-05-04",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderPrecdgProcFlow
+# @name A_SalesOrderPrecdgProcFlow_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderPrecdgProcFlow(SalesOrder='w-21060091',DocRelationshipUUID=21060091-2599-4518-b2e9-eec281cf0e3a)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderHeaderPrElement
+# @name A_SalesOrderHeaderPrElement_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderHeaderPrElement
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderHeaderPrElement
+# @name A_SalesOrderHeaderPrElement_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderHeaderPrElement
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "t-13735634",
+  "PricingProcedureStep": "634",
+  "PricingProcedureCounter": "634",
+  "ConditionType": "5634",
+  "PricingDateTime": "eTime-13735634",
+  "PriceConditionDeterminationDte": "2011-03-03",
+  "ConditionCalculationType": "634",
+  "ConditionBaseValue": 26544060.1416182,
+  "ConditionRateValue": 24222052.803382,
+  "ConditionCurrency": "35634",
+  "ConditionQuantity": 75010,
+  "ConditionQuantityUnit": "634",
+  "ConditionQuantitySAPUnit": "634",
+  "ConditionQuantityISOUnit": "634",
+  "ConditionCategory": "4",
+  "ConditionIsForStatistics": true,
+  "PricingScaleType": "4",
+  "ConditionOrigin": "4",
+  "IsGroupCondition": "4",
+  "ConditionRecord": "d-13735634",
+  "ConditionSequentialNumber": "634",
+  "TaxCode": "34",
+  "WithholdingTaxCode": "34",
+  "CndnRoundingOffDiffAmount": 854.336,
+  "ConditionAmount": 657730.161,
+  "TransactionCurrency": "35634",
+  "ConditionControl": "4",
+  "ConditionInactiveReason": "4",
+  "ConditionClass": "4",
+  "PrcgProcedureCounterForHeader": "634",
+  "FactorForConditionBasisValue": 67.26667287,
+  "StructureCondition": "4",
+  "PeriodFactorForCndnBasisValue": 1.18298995,
+  "PricingScaleBasis": "634",
+  "ConditionScaleBasisValue": 5445915.4923091,
+  "ConditionScaleBasisUnit": "634",
+  "ConditionScaleBasisCurrency": "35634",
+  "CndnIsRelevantForIntcoBilling": true,
+  "ConditionIsManuallyChanged": true,
+  "ConditionIsForConfiguration": true,
+  "VariantCondition": "VariantCondition-13735634",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderHeaderPrElement
+# @name A_SalesOrderHeaderPrElement_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderHeaderPrElement(SalesOrder='t-13735634',PricingProcedureStep='634',PricingProcedureCounter='634')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "t-13735634",
+  "PricingProcedureStep": "634",
+  "PricingProcedureCounter": "634",
+  "ConditionType": "5634",
+  "PricingDateTime": "eTime-13735634",
+  "PriceConditionDeterminationDte": "2011-03-03",
+  "ConditionCalculationType": "634",
+  "ConditionBaseValue": 26544060.1416182,
+  "ConditionRateValue": 24222052.803382,
+  "ConditionCurrency": "35634",
+  "ConditionQuantity": 75010,
+  "ConditionQuantityUnit": "634",
+  "ConditionQuantitySAPUnit": "634",
+  "ConditionQuantityISOUnit": "634",
+  "ConditionCategory": "4",
+  "ConditionIsForStatistics": true,
+  "PricingScaleType": "4",
+  "ConditionOrigin": "4",
+  "IsGroupCondition": "4",
+  "ConditionRecord": "d-13735634",
+  "ConditionSequentialNumber": "634",
+  "TaxCode": "34",
+  "WithholdingTaxCode": "34",
+  "CndnRoundingOffDiffAmount": 854.336,
+  "ConditionAmount": 657730.161,
+  "TransactionCurrency": "35634",
+  "ConditionControl": "4",
+  "ConditionInactiveReason": "4",
+  "ConditionClass": "4",
+  "PrcgProcedureCounterForHeader": "634",
+  "FactorForConditionBasisValue": 67.26667287,
+  "StructureCondition": "4",
+  "PeriodFactorForCndnBasisValue": 1.18298995,
+  "PricingScaleBasis": "634",
+  "ConditionScaleBasisValue": 5445915.4923091,
+  "ConditionScaleBasisUnit": "634",
+  "ConditionScaleBasisCurrency": "35634",
+  "CndnIsRelevantForIntcoBilling": true,
+  "ConditionIsManuallyChanged": true,
+  "ConditionIsForConfiguration": true,
+  "VariantCondition": "VariantCondition-13735634",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderHeaderPrElement
+# @name A_SalesOrderHeaderPrElement_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderHeaderPrElement(SalesOrder='t-13735634',PricingProcedureStep='634',PricingProcedureCounter='634')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderRelatedObject
+# @name A_SalesOrderRelatedObject_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderRelatedObject
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderRelatedObject
+# @name A_SalesOrderRelatedObject_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderRelatedObject
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "ct-6688531",
+  "SDDocRelatedObjectSequenceNmbr": "8531",
+  "SDDocumentRelatedObjectType": "88531",
+  "SDDocRelatedObjectSystem": "SDDocRelatedObjectSystem-6688531",
+  "SDDocRelatedObjectReference1": "SDDocRelatedObjectReference1-6688531",
+  "SDDocRelatedObjectReference2": "SDDocRelatedObjectReference2-6688531",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderRelatedObject
+# @name A_SalesOrderRelatedObject_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderRelatedObject(SalesOrder='ct-6688531',SDDocRelatedObjectSequenceNmbr='8531')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "ct-6688531",
+  "SDDocRelatedObjectSequenceNmbr": "8531",
+  "SDDocumentRelatedObjectType": "88531",
+  "SDDocRelatedObjectSystem": "SDDocRelatedObjectSystem-6688531",
+  "SDDocRelatedObjectReference1": "SDDocRelatedObjectReference1-6688531",
+  "SDDocRelatedObjectReference2": "SDDocRelatedObjectReference2-6688531",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderRelatedObject
+# @name A_SalesOrderRelatedObject_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderRelatedObject(SalesOrder='ct-6688531',SDDocRelatedObjectSequenceNmbr='8531')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderSubsqntProcFlow
+# @name A_SalesOrderSubsqntProcFlow_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderSubsqntProcFlow
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderSubsqntProcFlow
+# @name A_SalesOrderSubsqntProcFlow_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderSubsqntProcFlow
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "w-30793710",
+  "DocRelationshipUUID": "30793710-28f4-4ab9-92b4-541943d44192",
+  "SubsequentDocument": "t-30793710",
+  "SubsequentDocumentCategory": "3710",
+  "ProcessFlowLevel": "10",
+  "OverallSDProcessStatus": "0",
+  "CreationDate": "2003-09-22",
+  "CreationTime": "22:59:53",
+  "LastChangeDate": "2021-05-18",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderSubsqntProcFlow
+# @name A_SalesOrderSubsqntProcFlow_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderSubsqntProcFlow(SalesOrder='w-30793710',DocRelationshipUUID=30793710-28f4-4ab9-92b4-541943d44192)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "w-30793710",
+  "DocRelationshipUUID": "30793710-28f4-4ab9-92b4-541943d44192",
+  "SubsequentDocument": "t-30793710",
+  "SubsequentDocumentCategory": "3710",
+  "ProcessFlowLevel": "10",
+  "OverallSDProcessStatus": "0",
+  "CreationDate": "2003-09-22",
+  "CreationTime": "22:59:53",
+  "LastChangeDate": "2021-05-18",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderSubsqntProcFlow
+# @name A_SalesOrderSubsqntProcFlow_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderSubsqntProcFlow(SalesOrder='w-30793710',DocRelationshipUUID=30793710-28f4-4ab9-92b4-541943d44192)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderText
+# @name A_SalesOrderText_GET
+GET {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderText
+Authorization: Basic {{username}}:{{password}}
+
+
+### A_SalesOrderText
+# @name A_SalesOrderText_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderText
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "t-10967744",
+  "Language": "44",
+  "LongTextID": "7744",
+  "LongText": "LongText-10967744",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderText
+# @name A_SalesOrderText_PATCH
+PATCH {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderText(SalesOrder='t-10967744',Language='44',LongTextID='7744')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "t-10967744",
+  "Language": "44",
+  "LongTextID": "7744",
+  "LongText": "LongText-10967744",
+  "to_SalesOrder": {
+    "SalesOrder": "r-20536674"
+  }
+}
+
+
+### A_SalesOrderText
+# @name A_SalesOrderText_DELETE
+DELETE {{server}}/odata/v4/zapi-sales-order-srv/A_SalesOrderText(SalesOrder='t-10967744',Language='44',LongTextID='7744')
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+
+### rejectApprovalRequest
+# @name rejectApprovalRequest_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/rejectApprovalRequest
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "SalesOrder-19868648"
+}
+
+
+### releaseApprovalRequest
+# @name releaseApprovalRequest_POST
+POST {{server}}/odata/v4/zapi-sales-order-srv/releaseApprovalRequest
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "SalesOrder": "SalesOrder-9469437"
+}

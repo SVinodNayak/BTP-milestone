@@ -1,0 +1,77 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### A_SalesOrder
+# @name A_SalesOrder_GET
+GET {{server}}/odata/v4/catalog/A_SalesOrder
+Authorization: Basic {{username}}:{{password}}
+
+
+### SalesOrderApproval
+# @name SalesOrderApproval_GET
+GET {{server}}/odata/v4/catalog/SalesOrderApproval
+Authorization: Basic {{username}}:{{password}}
+
+
+### SalesOrderApproval Drafts GET
+# @name SalesOrderApproval_Drafts_GET
+GET {{server}}/odata/v4/catalog/SalesOrderApproval?$filter=(IsActiveEntity eq false)
+Authorization: Basic {{username}}:{{password}}
+
+
+### SalesOrderApproval Draft POST
+# @name SalesOrderApproval_Draft_POST
+POST {{server}}/odata/v4/catalog/SalesOrderApproval
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "salesOrderID": "salesOrderID-13726693",
+  "salesOrg": "salesOrg-13726693",
+  "soldToParty": "soldToParty-13726693",
+  "netValue": 55,
+  "salesOrder": {
+    "SalesOrder": "er-1340600"
+  }
+}
+
+
+### Result from POST request above
+@draftID={{SalesOrderApproval_Draft_POST.response.body.$.ID}}
+
+
+### SalesOrderApproval Draft PATCH
+# @name SalesOrderApproval_Draft_Patch
+PATCH {{server}}/odata/v4/catalog/SalesOrderApproval(ID={{draftID}},IsActiveEntity=false)
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "salesOrderID": "salesOrderID-13726693",
+  "salesOrg": "salesOrg-13726693",
+  "soldToParty": "soldToParty-13726693",
+  "netValue": 55,
+  "salesOrder": {
+    "SalesOrder": "er-1340600"
+  }
+}
+
+
+### SalesOrderApproval Draft Prepare
+# @name SalesOrderApproval_Draft_Prepare
+POST {{server}}/odata/v4/catalog/SalesOrderApproval(ID={{draftID}},IsActiveEntity=false)/CatalogService.draftPrepare
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{}
+
+
+### SalesOrderApproval Draft Activate
+# @name SalesOrderApproval_Draft_Activate
+POST {{server}}/odata/v4/catalog/SalesOrderApproval(ID={{draftID}},IsActiveEntity=false)/CatalogService.draftActivate
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{}
